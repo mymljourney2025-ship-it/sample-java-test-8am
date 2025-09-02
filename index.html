@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadath - DevOps Student</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #f8ffae 0%, #43c6ac 100%);
+            min-height: 100vh;
+            position: relative;
+        }
+        .header {
+            text-align: center;
+            padding: 40px 20px 20px 20px;
+        }
+        .header h1 {
+            font-size: 2.8em;
+            color: #2d2d2d;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 1.3em;
+            color: #555;
+        }
+        .books {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .book {
+            width: 70px;
+            height: 100px;
+            border-radius: 8px 8px 3px 3px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            position: relative;
+            font-weight: bold;
+            font-size: 1em;
+            color: #fff;
+            transition: transform 0.2s;
+        }
+        .book:hover {
+            transform: scale(1.08) rotate(-2deg);
+        }
+        .book:nth-child(1) { background: linear-gradient(135deg, #ff6a00 0%, #ee0979 100%); }
+        .book:nth-child(2) { background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%); }
+        .book:nth-child(3) { background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%); }
+        .book:nth-child(4) { background: linear-gradient(135deg, #00c6ff 0%, #0072ff 100%); }
+        .book:nth-child(5) { background: linear-gradient(135deg, #f953c6 0%, #b91d73 100%); }
+        .book:nth-child(6) { background: linear-gradient(135deg, #fc5c7d 0%, #6a82fb 100%); }
+        .book-label {
+            position: absolute;
+            bottom: 8px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            font-size: 0.9em;
+            opacity: 0.85;
+        }
+        .about {
+            max-width: 600px;
+            margin: 0 auto 40px auto;
+            background: rgba(255,255,255,0.8);
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .about h2 {
+            color: #185a9d;
+            margin-bottom: 12px;
+        }
+        .about p {
+            color: #333;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Sadath</h1>
+        <p>DevOps Student</p>
+    </div>
+    <div class="books">
+        <div class="book"><span class="book-label">Linux</span></div>
+        <div class="book"><span class="book-label">Cloud</span></div>
+        <div class="book"><span class="book-label">Docker</span></div>
+        <div class="book"><span class="book-label">Kubernetes</span></div>
+        <div class="book"><span class="book-label">CI/CD</span></div>
+        <div class="book"><span class="book-label">Python</span></div>
+    </div>
+    <div class="about">
+        <h2>About Sadath</h2>
+        <p>Sadath is a passionate DevOps student who loves learning about automation, cloud technologies, and modern software delivery. With a strong foundation in Linux, Docker, and Kubernetes, Sadath is on a journey to master the tools and practices that power today’s tech industry.</p>
+    </div>
+</body>
+</html>
